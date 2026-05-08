@@ -7,4 +7,6 @@ backend/__pycache__/
 *.pyc
 .env
 dist/
-frontend/dist/
+frontend/dist/git status
+/package.json
+/package-lock.json
