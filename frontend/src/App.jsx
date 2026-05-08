@@ -94,7 +94,7 @@ export default function App() {
     const fd = new FormData();
     fd.append("image", file);
     try {
-      const res = await fetch("http://127.0.0.1:5000/predict", { method: "POST", body: fd });
+      const res = await fetch("/predict"), { method: "POST", body: fd });
       const data = await res.json();
       const arr = Array.isArray(data) ? data : (data.top_results || [data]);
       setResults(arr);

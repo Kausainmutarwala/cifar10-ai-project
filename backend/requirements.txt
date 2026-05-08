@@ -1,6 +1,6 @@
-fastapi
-uvicorn
+flask
+flask-cors
 tensorflow
 numpy
 pillow
-python-multipart
+gunicorn
